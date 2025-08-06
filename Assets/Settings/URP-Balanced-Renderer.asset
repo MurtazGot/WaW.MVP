@@ -132,19 +132,19 @@ MonoBehaviour:
   cameraLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  stripBeautifyTonemappingACES: 1
+  stripBeautifyTonemappingACES: 0
   stripBeautifyTonemappingACESFitted: 1
   stripBeautifyTonemappingAGX: 1
-  stripBeautifySharpen: 1
+  stripBeautifySharpen: 0
   stripBeautifyDithering: 1
   stripBeautifyEdgeAA: 1
   stripBeautifyLUT: 1
   stripBeautifyLUT3D: 1
   stripBeautifyColorTweaks: 1
-  stripBeautifyBloom: 1
+  stripBeautifyBloom: 0
   stripBeautifyLensDirt: 1
   stripBeautifyChromaticAberration: 1
-  stripBeautifyDoF: 1
+  stripBeautifyDoF: 0
   stripBeautifyDoFTransparentSupport: 1
   stripBeautifyEyeAdaptation: 1
   stripBeautifyPurkinje: 1

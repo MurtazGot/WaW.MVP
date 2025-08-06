@@ -46,9 +46,6 @@ MonoBehaviour:
   directWrite:
     m_OverrideState: 1
     m_Value: 0
-  ignoreDepthTexture:
-    m_OverrideState: 1
-    m_Value: 0
   downsampling:
     m_OverrideState: 1
     m_Value: 0
@@ -60,6 +57,96 @@ MonoBehaviour:
     m_Value: 1
   downsamplingBilinear:
     m_OverrideState: 0
+    m_Value: 0
+  optimizeBuildBeautifyAuto:
+    m_OverrideState: 1
+    m_Value: 1
+  stripBeautifyTonemapping:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyTonemappingACESFitted:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyTonemappingAGX:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifySharpen:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyDithering:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyEdgeAA:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyLUT:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyLUT3D:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyColorTweaks:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyBloom:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyLensDirt:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyChromaticAberration:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyDoF:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyDoFTransparentSupport:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyEyeAdaptation:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyPurkinje:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyVignetting:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyOutline:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyNightVision:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyThermalVision:
+    m_OverrideState: 1
+    m_Value: 0
+  stripBeautifyFrame:
+    m_OverrideState: 1
+    m_Value: 0
+  optimizeBuildUnityPPSAuto:
+    m_OverrideState: 1
+    m_Value: 1
+  stripUnityFilmGrain:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityDithering:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityTonemapping:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityBloom:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityChromaticAberration:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityDistortion:
+    m_OverrideState: 1
+    m_Value: 0
+  stripUnityDebugVariants:
+    m_OverrideState: 1
     m_Value: 0
   sharpenIntensity:
     m_OverrideState: 1
@@ -101,7 +188,7 @@ MonoBehaviour:
     m_Value: 0
   tonemap:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 2
   tonemapAGXGamma:
     m_OverrideState: 0
     m_Value: 2.5
@@ -132,12 +219,12 @@ MonoBehaviour:
   tintColor:
     m_OverrideState: 0
     m_Value: {r: 1, g: 1, b: 1, a: 0}
-  colorTempBlend:
-    m_OverrideState: 0
-    m_Value: 0
   colorTemp:
     m_OverrideState: 0
     m_Value: 6550
+  colorTempBlend:
+    m_OverrideState: 0
+    m_Value: 0
   lut:
     m_OverrideState: 0
     m_Value: 0
@@ -545,9 +632,6 @@ MonoBehaviour:
   depthOfFieldMaxBlurRadius:
     m_OverrideState: 0
     m_Value: 1000
-  depthOfFieldResolutionInvariant:
-    m_OverrideState: 0
-    m_Value: 0
   depthOfFieldMaxDistance:
     m_OverrideState: 0
     m_Value: 1
@@ -569,16 +653,6 @@ MonoBehaviour:
   eyeAdaptationSpeedToDark:
     m_OverrideState: 0
     m_Value: 0.2
-  eyeAdaptationMeteringMode:
-    m_OverrideState: 0
-    m_Value: 0
-  eyeAdaptationMinCameraDistance:
-    m_OverrideState: 0
-    m_Value: 0
-  eyeAdaptationMask:
-    m_OverrideState: 0
-    m_Value: {fileID: 0}
-    dimension: 1
   purkinje:
     m_OverrideState: 0
     m_Value: 0
@@ -623,26 +697,17 @@ MonoBehaviour:
     m_Value: {fileID: 0}
     dimension: 1
   outline:
-    m_OverrideState: 1
-    m_Value: 1
-  outlineColor:
-    m_OverrideState: 1
-    m_Value: {r: 0, g: 0, b: 0, a: 0.8}
-  outlineTechnique:
-    m_OverrideState: 1
-    m_Value: 0
-  outlineMinSeparation:
     m_OverrideState: 0
-    m_Value: 1
+    m_Value: 0
+  outlineColor:
+    m_OverrideState: 0
+    m_Value: {r: 0, g: 0, b: 0, a: 0.8}
   outlineThreshold:
-    m_OverrideState: 1
-    m_Value: 0.417
+    m_OverrideState: 0
+    m_Value: 0.2
   outlineMinDepthThreshold:
     m_OverrideState: 0
     m_Value: 0
-  outlineSaturationDiffThreshold:
-    m_OverrideState: 0
-    m_Value: 0.015
   outlineCustomize:
     m_OverrideState: 0
     m_Value: 0
@@ -670,9 +735,6 @@ MonoBehaviour:
     m_OverrideState: 0
     m_Value: 0
   outlineUsesOptimizedShader:
-    m_OverrideState: 0
-    m_Value: 0
-  outlineLayerCutOff:
     m_OverrideState: 0
     m_Value: 0
   nightVision:
